@@ -30,8 +30,11 @@ print(type(current_year))
 print(type(is_married))
 print(type(is_light_on))
 print(type(is_true))
-print(len(first_name))
-print(len(last_name))
+
+if len(first_name) > len(last_name):
+    print("First Name is longer than last name")
+else:
+      print("Last Name is longer than first name")
 
 print("---------------------------------------------")
 num_one = 5
