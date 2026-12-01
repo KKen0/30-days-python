@@ -2,7 +2,6 @@
 
 # Exercises: Level 1
 from datetime import date
-from operator import add
 import math
 
 first_name = "Kevin"
@@ -19,7 +18,7 @@ is_married = False
 is_true = True
 is_light_on = False
 
-one_line = f"{first_name} {last_name} {country} {city} {age} {current_year} {is_married} {is_true} {is_light_on}"
+first_name, last_name, age = "Kevin", "D.", 23
 
 # Exercises: Level 2
 print(type(first_name))
@@ -31,19 +30,21 @@ print(type(current_year))
 print(type(is_married))
 print(type(is_light_on))
 print(type(is_true))
-
 print(len(first_name))
 print(len(last_name))
 
+print("---------------------------------------------")
 num_one = 5
 num_two = 4
 
-print(add(num_one, num_two))
+total =num_one + num_two
+print(total)
 print(num_one - num_two)
 print(num_one * num_two)
 print(num_one / num_two)
 print(num_two % num_one)
-print(num_two // num_one)
+print(num_one // num_two)
+print("---------------------------------------------")
 
 radius_circle = 30
 area_of_circle = math.pi * radius_circle ** 2
@@ -51,7 +52,8 @@ circum_of_circle = 2* math.pi * radius_circle
 print(area_of_circle)
 print(circum_of_circle)
 
-radius_circle = input("Enter radius of circle: ")
+radius_circle = float(input("Enter radius of circle: "))
+area_of_circle = math.pi * radius_circle ** 2
 print(area_of_circle)
 
 first_name = input("Enter first name: ")
