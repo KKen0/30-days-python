@@ -20,14 +20,14 @@ side_a = int(input("Enter side a: "))
 side_b = int(input("Enter side b: "))
 side_c = int(input("Enter side c: "))
 perimeter = int(side_a + side_b + side_c)
-print(f"The perimeter of the triangle is {perimeter}")
+print(f"The perimeter of the perimeter is {perimeter}")
 print("--------------------\n")
 
 print("Exercise 6: Area & Perimeter of Rectangle")
 length = int(input("Enter length of rectangle: "))
 width = int(input("Enter width of rectangle: "))
 area = length * width
-perimeter = 2 * length * width
+perimeter = 2 * (length + width)
 print(f"The area of the rectangle is {area}")
 print(f"The perimeter of the rectangle is {perimeter}")
 print("--------------------\n")
@@ -53,7 +53,9 @@ print(x_intercept)
 x1, y1 = 2, 2
 x2, y2 = 6, 10
 m2 = (y2 - y1) / (x2 - x1)
+euclidean_distance = math.sqrt((x2 - x1)**2 + (y2 - y1)**2)
 print(m2)
+print(euclidean_distance)
 
 print(m1 == m2)
 print("--------------------\n")
@@ -95,9 +97,9 @@ else:
 
 print(7 // 3 == int(2.7))
 
-print("10" == 10)
+print(type("10") == type(10))
 
-print(int(9.8) == 10)
+print("9.8" == 10)
 print("--------------------\n")
 
 print("Exercise 21-23: Words to check length and to check the word")
